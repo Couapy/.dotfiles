@@ -1,0 +1,10 @@
+{
+	"pprint with indent": {
+		"prefix": "pp",
+		"body": [
+			"from pprint import pprint",
+			"pprint($1, indent=2)"
+		],
+		"description": "Pretty print with indent"
+	},
+}

@@ -1,0 +1,324 @@
+{
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[jinja-html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "yzhang.markdown-all-in-one",
+    "editor.wordWrap": "off"
+  },
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnPaste": false,
+    "editor.rulers": [
+      80
+    ],
+    "editor.tabSize": 4,
+    "diffEditor.ignoreTrimWhitespace": false
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[yaml]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "diffEditor.ignoreTrimWhitespace": false
+  },
+  "debug.allowBreakpointsEverywhere": true,
+  "debug.console.closeOnEnd": true,
+  "debug.internalConsoleOptions": "neverOpen",
+  "debug.onTaskErrors": "abort",
+  "debug.openExplorerOnEnd": true,
+  "diffEditor.renderSideBySide": false,
+  "docker.containers.description": [
+    "State",
+    "Status"
+  ],
+  "docker.containers.label": "ContainerName",
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "explicit",
+    "source.unusedImports": "explicit"
+  },
+  "editor.cursorBlinking": "smooth",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.fontFamily": "'Fira Code', 'Font Awesome 5 Brands', 'Font Awesome 5 Free', 'Font Awesome 5 Free Solid', 'Droid Sans Mono', 'monospace', monospace, 'Droid Sans Fallback'",
+  "editor.fontLigatures": true,
+  "editor.formatOnSave": true,
+  "editor.inlineSuggest.enabled": true,
+  "editor.largeFileOptimizations": false,
+  "editor.linkedEditing": true,
+  "editor.multiCursorModifier": "ctrlCmd",
+  "editor.quickSuggestionsDelay": 0,
+  "editor.stickyScroll.enabled": true,
+  "editor.suggest.insertMode": "replace",
+  "editor.suggest.showStatusBar": true,
+  "editor.suggestSelection": "recentlyUsedByPrefix",
+  "editor.tabSize": 2,
+  "emmet.triggerExpansionOnTab": true,
+  "eslint.format.enable": true,
+  "eslint.lintTask.enable": true,
+  "eslint.validate": [
+    "typescript",
+    "typescriptreact"
+  ],
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "files.associations": {
+    "*.cf": "ini",
+    "*.fish": "shellscript",
+    "*.j2": "django-html",
+    "*.pl": "prolog",
+    "*.rasi": "css",
+    ".env": "properties",
+    ".env.dev": "ini",
+    ".env.development": "properties",
+    ".env.local": "ini",
+    ".env.sample": "properties",
+    ".sequelizerc": "javascript",
+    "config": "properties",
+    "entrypoint": "shellscript",
+    "start": "shellscript",
+    "start-celerybeat": "shellscript",
+    "start-worker": "shellscript"
+  },
+  "files.enableTrash": true,
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.DS_Store": true,
+    "**/.ipython": true,
+    "**/.pytest_cache": true
+  },
+  "files.insertFinalNewline": true,
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.showPushSuccessNotification": true,
+  "git.suggestSmartCommit": false,
+  "github.copilot.enable": {
+    "*": true
+  },
+  "gitlens.advanced.messages": {
+    "suppressLineUncommittedWarning": true,
+    "suppressRebaseSwitchToTextWarning": true
+  },
+  "gitlens.hovers.currentLine.over": "line",
+  "isort.args": [
+    "--profile",
+    "black"
+  ],
+  "javascript.format.semicolons": "remove",
+  "javascript.preferences.importModuleSpecifierEnding": "js",
+  "javascript.preferences.quoteStyle": "single",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "material-icon-theme.folders.associations": {
+    "deploy": "project",
+    "serializers": "json",
+    "viewsets": "views",
+    "repositories": "mappings",
+    "migrations": "scripts",
+    "directors": "components",
+    "builders": "tools",
+  },
+  "merge-conflict.autoNavigateNextConflict.enabled": true,
+  "problems.autoReveal": false,
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.indexing": true,
+  "python.analysis.inlayHints.functionReturnTypes": true,
+  "python.analysis.inlayHints.variableTypes": true,
+  "scm.defaultViewMode": "tree",
+  "search.showLineNumbers": true,
+  "search.smartCase": true,
+  "security.workspace.trust.untrustedFiles": "open",
+  "telemetry.telemetryLevel": "off",
+  "terminal.explorerKind": "external",
+  "terminal.external.linuxExec": "kitty",
+  "terminal.integrated.copyOnSelection": true,
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.fontFamily": "'Fira Code', 'MesloLGS Nerd Font', 'monospace'",
+  "terminal.integrated.persistentSessionScrollback": 300,
+  "terminal.integrated.scrollback": 3000,
+  "terminal.integrated.tabs.focusMode": "singleClick",
+  "typescript.format.semicolons": "remove",
+  "typescript.preferences.quoteStyle": "single",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "window.restoreFullscreen": true,
+  "workbench.colorTheme": "GitHub Light",
+  "workbench.editor.enablePreviewFromCodeNavigation": true,
+  "workbench.editor.enablePreviewFromQuickOpen": true,
+  "workbench.editor.openPositioning": "last",
+  "workbench.editor.scrollToSwitchTabs": true,
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.panel.defaultLocation": "right",
+  "workbench.productIconTheme": "material-product-icons",
+  "workbench.startupEditor": "none",
+  "workbench.tree.enableStickyScroll": true,
+  "workbench.tree.indent": 15,
+  "errorLens.gutterIconsEnabled": true,
+  "errorLens.severityText": [
+    "Error",
+    "Warning",
+    "Info",
+    "Hint"
+  ],
+  "errorLens.followCursor": "allLinesExceptActive",
+  "redhat.telemetry.enabled": false,
+  "conventionalCommits.gitmoji": false,
+  "editor.accessibilitySupport": "off",
+  "docker.containers.sortBy": "Label",
+  "conventionalCommits.autoCommit": false,
+  "conventionalCommits.promptFooter": false,
+  "[toml]": {
+    "editor.defaultFormatter": "tamasfe.even-better-toml"
+  },
+  "git.decorations.enabled": false,
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+  "editor.inlineSuggest.showToolbar": "always",
+  "git.openRepositoryInParentFolders": "never",
+  "editor.fontSize": 15,
+  "python.analysis.gotoDefinitionInStringLiteral": true,
+  "errorLens.messageTemplate": "$code: $message ($source)",
+  "python.analysis.autoFormatStrings": true,
+  "gitlens.graph.layout": "editor",
+  "gitlens.graph.minimap.additionalTypes": [
+    "localBranches",
+    "stashes",
+    "tags"
+  ],
+  "gitlens.graph.scrollMarkers.additionalTypes": [
+    "stashes",
+    "localBranches",
+    "tags"
+  ],
+  "vs-kubernetes": {
+    "vscode-kubernetes.kubectl-path.linux": "/home/mael/.local/state/vs-kubernetes/tools/kubectl/kubectl",
+    "vscode-kubernetes.minikube-path.linux": "/home/mael/.local/state/vs-kubernetes/tools/minikube/linux-amd64/minikube",
+    "vs-kubernetes.crd-code-completion": "enabled"
+  },
+  "terminal.integrated.gpuAcceleration": "off",
+  "git.allowForcePush": true,
+  "git.confirmForcePush": false,
+  "window.autoDetectColorScheme": true,
+  "security.workspace.trust.enabled": false,
+  "workbench.editor.empty.hint": "hidden",
+  "editor.minimap.showSlider": "always",
+  "editor.minimap.enabled": false,
+  "window.menuBarVisibility": "toggle",
+  "remote.autoForwardPortsSource": "hybrid",
+  "editor.occurrencesHighlight": "multiFile",
+  "terminal.integrated.stickyScroll.maxLineCount": 2,
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "git-graph.dialog.rebase.launchInteractiveRebase": true,
+  "sql-formatter.uppercase": true,
+  "window.zoomLevel": 0.8,
+  "mdb.sendTelemetry": false,
+  "mdb.confirmRunAll": false,
+  "gitlens.telemetry.enabled": false,
+  "testing.automaticallyOpenPeekView": "never",
+  "zenMode.fullScreen": false,
+  "zenMode.centerLayout": false,
+  "coverage-gutters.coverageReportFileName": "docs/coverage/**/index.html",
+  "coverage-gutters.showLineCoverage": true,
+  "coverage-gutters.showGutterCoverage": true,
+  "coverage-gutters.highlightlight": "",
+  "gitlens.launchpad.indicator.enabled": false,
+  "git.ignoreMissingGitWarning": true,
+  "github.copilot.editor.enableAutoCompletions": true,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "supermaven.otherWarning": false,
+  "supermaven.enableFixWithSupermaven": true,
+  "supermaven.enable": {
+    "*": true
+  },
+  "conventionalCommits.showNewVersionNotes": false,
+  "supermaven.allowGitignore": false,
+  "gitlens.heatmap.locations": [
+    "gutter",
+    "overview"
+  ],
+  "editor.tokenColorCustomizations": {
+    "textMateRules": []
+  },
+  "window.customTitleBarVisibility": "windowed",
+  "testing.automaticallyOpenTestResults": "neverOpen",
+  "editor.pasteAs.preferences": [
+    "text.updateImports.jsts"
+  ],
+  "window.newWindowProfile": "Default",
+  "containers.containers.description": [
+    "State",
+    "Status"
+  ],
+  "containers.containers.label": "ContainerName",
+  "containers.containers.sortBy": "Label",
+  "docker.extension.enableComposeLanguageServer": false,
+  "editor.aiStats.enabled": true,
+  "git.blame.editorDecoration.enabled": false,
+  "git.blame.statusBarItem.enabled": true,
+  "mdb.mcp.server": "prompt",
+  "[sql]": {
+    "editor.defaultFormatter": "adpyke.vscode-sql-formatter"
+  },
+  "[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "chat.editing.confirmEditRequestRemoval": false,
+  "workbench.activityBar.location": "top",
+  "workbench.secondarySideBar.defaultVisibility": "visible",
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "terminal.integrated.stickyScroll.enabled": false,
+  "chat.tools.terminal.autoApprove": {
+    "git commit": true
+  },
+  "workbench.preferredLightColorTheme": "GitHub Light",
+  "debug.breakpointsView.presentation": "tree",
+  "python.analysis.typeCheckingMode": "off",
+  "chat.viewSessions.orientation": "stacked",
+  "chat.tools.urls.autoApprove": {
+    "https://code.visualstudio.com": true,
+    "https://github.com/microsoft/vscode/wiki/*": true,
+    "https://gitlab.com": {
+      "approveRequest": false,
+      "approveResponse": true
+    }
+  },
+  "workbench.editor.useModal": "some",
+  "workbench.panel.showLabels": false,
+  "claudeCode.preferredLocation": "panel",
+  "terminal.integrated.initialHint": false,
+  "git.replaceTagsWhenPull": true,
+  "diffEditor.experimental.showMoves": true,
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.md": "vscode.markdown.editor"
+  },
+  "claudeCode.hideOnboarding": true,
+  "task.allowAutomaticTasks": "off",
+  "workbench.experimental.modernUI": false
+}
