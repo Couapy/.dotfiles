@@ -1,0 +1,14 @@
+aptakube
+claude-code
+claude-desktop-extra
+cura-bin
+devcontainer-cli
+find-the-command
+firefox-gnome-theme
+google-chrome
+mongodb-tools
+neofetch
+spotify
+ventoy-bin
+visual-studio-code-bin
+yay

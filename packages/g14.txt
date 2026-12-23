@@ -1,0 +1,4 @@
+# Only for the ASUS ROG Zephyrus G14 (AMD + NVIDIA)
+amd-ucode vulkan-radeon
+nvidia-open nvidia-settings nvidia-utils
+asusctl rog-control-center

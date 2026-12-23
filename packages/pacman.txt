@@ -1,0 +1,40 @@
+# System
+base base-devel linux linux-firmware btrfs-progs efibootmgr zram-generator
+bluez bluez-utils networkmanager networkmanager-openvpn nm-connection-editor openvpn
+power-profiles-daemon flatpak pacman-contrib man-db
+
+# Audio
+alsa-utils libpulse pavucontrol pipewire pipewire-alsa pipewire-jack pipewire-pulse
+gst-plugin-pipewire wireplumber easyeffects calf deepfilternet-ladspa lsp-plugins-lv2 mda.lv2
+
+# Shell and command line tools
+chezmoi fish fisher kitty nano fzf jq less tree wget rsync entr onefetch ex-vi-compat
+htop nvtop powertop hdparm smartmontools usbutils gptfdisk v4l-utils
+arp-scan bind net-tools sshtunnel
+
+# Development
+git git-lfs github-cli glab nodejs npm uv python-virtualenv python-weasyprint pgcli
+docker docker-buildx docker-compose dive helm helmfile k9s kubectl
+android-tools qmk
+
+# GNOME
+gdm gnome-shell gnome-session gnome-control-center gnome-settings-daemon gnome-keyring
+gnome-backgrounds gnome-browser-connector gnome-color-manager gnome-extensions-app
+gnome-menus gnome-remote-desktop gnome-tweaks gnome-user-share gnome-software
+grilo-plugins gst-thumbnailers tecla xdg-desktop-portal-gnome xdg-user-dirs-gtk
+nautilus sushi gvfs gvfs-afc gvfs-dnssd gvfs-goa gvfs-gphoto2 gvfs-mtp gvfs-nfs
+gvfs-onedrive gvfs-smb gvfs-wsdd
+baobab decibels evince gnome-calculator gnome-calendar gnome-characters gnome-clocks
+gnome-console gnome-disk-utility gnome-font-viewer gnome-logs gnome-system-monitor
+gnome-text-editor gnome-weather loupe papers seahorse showtime simple-scan snapshot
+
+# Applications
+audacity discord firefox freecad gimp gparted libreoffice-fresh obsidian signal-desktop
+thunderbird
+
+# Fonts
+noto-fonts noto-fonts-cjk noto-fonts-extra ttf-dejavu ttf-droid ttf-fira-code
+ttf-liberation ttf-meslo-nerd ttf-roboto ttf-ubuntu-font-family
+
+# Graphics
+vulkan-icd-loader

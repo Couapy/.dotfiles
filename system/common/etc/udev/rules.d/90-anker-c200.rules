@@ -1,0 +1,10 @@
+# Anker PowerConf C200: the camera forgets its image settings on unplug, re-apply the tuned ones.
+# Contrast above ~52 crushes dark clothes to pure black and brightness above ~42 blows out the white
+# walls, so both stay near neutral. White balance is fixed at 4100 K for a neutral skin tone
+# (4000 K turns everything blue in daylight). Focus is fixed on the face at desk distance: continuous
+# autofocus hunts and locks onto the microphone. Temperature and focus can only be set once their
+# automatic mode is off, hence two separate calls.
+ACTION=="add", SUBSYSTEM=="video4linux", ATTRS{idVendor}=="291a", ATTRS{idProduct}=="3369", ATTR{index}=="0", RUN+="/usr/bin/v4l2-ctl -d $devnode -c brightness=42,contrast=52,saturation=54,gamma=420,sharpness=45,power_line_frequency=1,zoom_absolute=100,white_balance_automatic=0,focus_automatic_continuous=0", RUN+="/usr/bin/v4l2-ctl -d $devnode -c white_balance_temperature=4100,focus_absolute=465"
+
+# Make the Anker the only camera while it is plugged (also when the built-in one enumerates last at boot).
+ACTION=="add|remove", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ENV{PRODUCT}=="291a/3369/*|3277/18/*", RUN+="/usr/local/bin/default-webcam-sync"

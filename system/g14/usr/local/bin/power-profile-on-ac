@@ -1,0 +1,8 @@
+#!/bin/sh
+# Any online Mains (barrel) or USB (USB-C PD) supply means we are on AC.
+for supply in /sys/class/power_supply/*; do
+    case "$(cat "$supply/type")" in
+        Mains|USB) [ "$(cat "$supply/online")" = 1 ] && exec powerprofilesctl set balanced ;;
+    esac
+done
+exec powerprofilesctl set power-saver

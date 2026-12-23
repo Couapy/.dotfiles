@@ -1,0 +1,1 @@
+SUBSYSTEM=="power_supply", ACTION=="change", ATTR{type}=="Mains|USB", RUN+="/usr/local/bin/power-profile-on-ac"

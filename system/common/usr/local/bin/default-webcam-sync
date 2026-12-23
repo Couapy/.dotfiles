@@ -1,0 +1,15 @@
+#!/bin/sh
+# Hide the built-in webcam (3277:0018) while the Anker PowerConf C200 (291a:3369) is plugged,
+# so every app (browsers, Discord...) picks the Anker without per-app settings.
+
+usb_devices() {
+	for d in /sys/bus/usb/devices/*; do
+		[ "$(cat "$d/idVendor" 2>/dev/null):$(cat "$d/idProduct" 2>/dev/null)" = "$1" ] && echo "$d"
+	done
+}
+
+if [ -n "$(usb_devices 291a:3369)" ]; then authorized=0; else authorized=1; fi
+for d in $(usb_devices 3277:0018); do
+	echo "$authorized" > "$d/authorized"
+done
+exit 0
