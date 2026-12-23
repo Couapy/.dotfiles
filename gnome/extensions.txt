@@ -1,0 +1,12 @@
+Vitals@CoreCoding.com
+appindicatorsupport@rgcjonas.gmail.com
+auto-move-windows@gnome-shell-extensions.gcampax.github.com
+azwallpaper@azwallpaper.gitlab.com
+blur-my-shell@aunetx
+caffeine@patapon.info
+dash-to-dock@micxgx.gmail.com
+fullscreen-notifications@sorrow.about.alice.pm.me
+grand-theft-focus@zalckos.github.com
+pip-on-top@rafostar.github.com
+status-icons@gnome-shell-extensions.gcampax.github.com
+user-theme@gnome-shell-extensions.gcampax.github.com
