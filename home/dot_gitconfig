@@ -1,0 +1,102 @@
+[user]
+  name = Maël Marchand
+	email = mael@marchand.cloud
+  signingkey = 7915E4AD2F70AEEF
+
+[color]
+  ui = auto
+
+[alias]
+	lg1 = log --graph --abbrev-commit --decorate --format=tformat:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all
+	lg2 = log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(bold yellow)%d%C(reset)%n''      %C(white)%s%C(reset) %C(dim white)- %an%C(reset)' --all
+	lg = "!f() { git lg1 -50 --color=always \"$@\" | tac | perl -pe 's{^((?:\\e\\[[0-9;]*m|[ *|/\\\\_.-])*)}{$1 =~ tr#/\\\\#\\\\/#r}e'; }; f"
+  authors = shortlog -sn --all
+	fuckit = "!f() { git commit -m \"$(curl -s https://whatthecommit.com/index.txt)\" \"$@\"; }; f"
+  amend = commit --no-edit --amend --date="original-date"
+  rbi = rebase --interactive --committer-date-is-author-date
+
+[filter "lfs"]
+  clean = git-lfs clean -- %f
+  smudge = git-lfs smudge -- %f
+  process = git-lfs filter-process
+  required = true
+
+[advice]
+  detachedHead = false
+
+[push]
+  followTags = true
+	autoSetupRemote = true
+
+[fetch]
+  prune = true
+
+[pull]
+  rebase = true
+
+[merge]
+  ff = true
+
+[commit]
+  gpgsign = true
+
+[tag]
+  gpgSign = true
+
+[init]
+  defaultBranch = main
+
+[remote "origin"]
+  prune = true
+
+[core]
+  autocrlf = input
+	editor = code --wait
+  pager = cat
+  whitespace = -trailing-space
+
+[diff]
+  # Use better, descriptive initials (c, i, w) instead of a/b.
+  mnemonicPrefix = true
+  # Show renames/moves as such
+  renames = true
+  # When using --word-diff, assume --word-diff-regex=.
+  wordRegex = .
+  # Display submodule-related information (commit listings)
+  submodule = log
+  # Use VSCode as default diff tool when running `git diff-tool`
+  tool = vscode
+  # Add more colors to diff
+  colorMoved = zebra
+
+[difftool "vscode"]
+  cmd = code --wait --diff $LOCAL $REMOTE
+
+[log]
+  abbrevCommit = true
+  follow = true
+  decorate = false
+
+[rebase]
+  autoStash = true
+
+[tag]
+  sort = version:refname
+
+[versionsort]
+  prereleaseSuffix = -pre
+  prereleaseSuffix = .pre
+  prereleaseSuffix = -beta
+  prereleaseSuffix = .beta
+  prereleaseSuffix = -rc
+  prereleaseSuffix = .rc
+
+[help]
+  autoCorrect = immediate
+
+[safe]
+	directory = /app
+
+# Machine-specific values, kept out of the public repository.
+[include]
+	path = ~/.config/git/local
