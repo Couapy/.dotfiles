@@ -1,0 +1,11 @@
+set autoindent
+set brackets ""')>]}"
+set indicator
+set linenumbers
+set matchbrackets "(<[{)>]}"
+set mouse
+set positionlog
+set tabsize 2
+set tabstospaces
+set trimblanks
+include "/usr/share/nano/*.nanorc"
