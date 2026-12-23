@@ -22,4 +22,8 @@ dconf dump / | awk -v sections="^\\\\[($gnome_sections)\\\\]$" -v state="$gnome_
 gnome-extensions list --user --enabled | LC_ALL=C sort > gnome/extensions.txt
 code --list-extensions | LC_ALL=C sort > vscode/extensions.txt
 
+# The package lists are curated by hand: only report what they miss.
+echo "Installed but not listed in packages/:"
+LC_ALL=C comm -23 <(pacman -Qqe | LC_ALL=C sort) <(sed 's/#.*//' packages/{pacman,g14,aur}.txt | xargs -n1 | LC_ALL=C sort) | column
+
 git status --short
